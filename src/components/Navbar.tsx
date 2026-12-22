@@ -10,11 +10,11 @@ export function BrandLogo({ href = "/" }: { href?: string }) {
   return (
     <Link href={href} className="inline-flex items-center gap-2 group">
       <span className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-[#161614] bg-[#FDE047] font-display font-bold text-sm text-[#161614] shadow-[2px_2px_0px_#161614] transition-transform group-hover:-translate-y-0.5">
-        BR
+        PP
       </span>
       <span className="font-display text-xl font-bold tracking-tight text-[#161614]">
-        Brief
-        <span className="bg-[#FDE047] px-1 rounded-xs">Ready</span>
+        Pitch
+        <span className="bg-[#FDE047] px-1 rounded-xs">Pilot</span>
       </span>
     </Link>
   );

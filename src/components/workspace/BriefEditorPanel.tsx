@@ -145,7 +145,7 @@ export function BriefEditorPanel({
 <html lang="en">
 <head>
 <meta charset="utf-8" />
-<title>BriefReady — ${projectTitle}</title>
+<title>PitchPilot — ${projectTitle}</title>
 <style>
   body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 48px auto; padding: 0 24px; color: #161614; line-height: 1.65; }
   h1 { font-size: 1.75rem; border-bottom: 3px solid #FDE047; padding-bottom: 8px; }

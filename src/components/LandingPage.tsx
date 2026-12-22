@@ -411,7 +411,7 @@ export function LandingPage() {
                 </h1>
 
                 <p className="text-base sm:text-lg text-[#524E47] leading-relaxed max-w-xl">
-                  BriefReady helps freelancers, clients and teams transform unclear project requests
+                  PitchPilot helps freelancers, clients and teams transform unclear project requests
                   into structured requirements, actionable deliverables and professional project
                   briefs.
                 </p>
@@ -540,7 +540,7 @@ export function LandingPage() {
                         >
                           <div className="flex items-center justify-between mb-1">
                             <span className="font-mono-label text-[11px] uppercase tracking-wider text-[#78716C]">
-                              BRIEFREADY SAFETY GATE · QUOTE VERIFIED
+                              PITCHPILOT SAFETY GATE · QUOTE VERIFIED
                             </span>
                             <span className="rounded bg-[#DCFCE7] border border-[#86EFAC] px-2 py-0.5 text-[11px] font-mono-label text-[#166534]">
                               4 CONFIRMED · 3 UNCLEAR · 4 MISSING
@@ -752,7 +752,7 @@ export function LandingPage() {
                   <div className="rounded-lg border border-[#E4DFD4] bg-[#F7F5F0] p-4">
                     <div className="font-display text-3xl font-bold text-[#161614]">100%</div>
                     <p className="mt-1 text-xs text-[#524E47]">
-                      of BriefReady confirmed points trace back to an exact client quote.
+                      of PitchPilot confirmed points trace back to an exact client quote.
                     </p>
                   </div>
                 </div>
@@ -1029,7 +1029,7 @@ export function LandingPage() {
                   href="/login"
                   className="inline-flex items-center gap-2 rounded-md bg-[#FDE047] px-7 py-3.5 text-sm sm:text-base font-bold text-[#161614] hover:bg-[#FEF08A] transition-colors"
                 >
-                  Open BriefReady Platform
+                  Open PitchPilot Platform
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
@@ -1047,7 +1047,7 @@ export function LandingPage() {
       <footer className="border-t border-[#E4DFD4] bg-white py-8">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#524E47]">
           <div className="flex items-center gap-3">
-            <span className="font-display font-bold text-sm text-[#161614]">BriefReady</span>
+            <span className="font-display font-bold text-sm text-[#161614]">PitchPilot</span>
             <span>·</span>
             <span>Turn conversations into crystal-clear project briefs.</span>
           </div>

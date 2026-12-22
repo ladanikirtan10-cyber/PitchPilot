@@ -115,7 +115,7 @@ export function LoginClient({ existingUser }: { existingUser: SafeUser | null })
       toast(
         mode === "login"
           ? `Signed in as ${data.user.name}.`
-          : `Welcome to BriefReady, ${data.user.name}!`
+          : `Welcome to PitchPilot, ${data.user.name}!`
       );
       router.push(destinationForRole(data.user.role));
       router.refresh();
@@ -181,10 +181,10 @@ export function LoginClient({ existingUser }: { existingUser: SafeUser | null })
         <div className="relative z-10 flex items-center justify-between">
           <Link href="/" className="inline-flex items-center gap-2.5">
             <span className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-[#FDE047] bg-[#FDE047] font-display font-bold text-sm text-[#161614]">
-              BR
+              PP
             </span>
             <span className="font-display text-xl font-bold tracking-tight text-white">
-              Brief<span className="text-[#FDE047]">Ready</span>
+              Pitch<span className="text-[#FDE047]">Pilot</span>
             </span>
           </Link>
 
@@ -206,7 +206,7 @@ export function LoginClient({ existingUser }: { existingUser: SafeUser | null })
               Turn conversations into crystal-clear project briefs.
             </h1>
             <p className="text-sm sm:text-base text-[#D6D3CD] leading-relaxed">
-              BriefReady helps freelancers, clients and teams transform unclear project requests
+              PitchPilot helps freelancers, clients and teams transform unclear project requests
               into structured requirements, actionable deliverables and professional project briefs.
             </p>
           </div>
@@ -214,7 +214,7 @@ export function LoginClient({ existingUser }: { existingUser: SafeUser | null })
           {/* Animated Vague Request -> Structured Brief Illustration */}
           <div className="rounded-xl border border-white/15 bg-white/5 p-5 space-y-4 backdrop-blur-xs">
             <div className="flex items-center justify-between text-[11px] font-mono-label text-[#A8A29E]">
-              <span>HOW BRIEFREADY STRUCTURES SCOPE</span>
+              <span>HOW PITCHPILOT STRUCTURES SCOPE</span>
               <span>
                 STEP {animStep + 1} / {ILLUSTRATION_STEPS.length}
               </span>
@@ -261,7 +261,7 @@ export function LoginClient({ existingUser }: { existingUser: SafeUser | null })
 
         <div className="relative z-10 text-xs text-[#A8A29E] flex flex-wrap items-center justify-between gap-2">
           <span>Role-based access control · Verified quotes</span>
-          <span className="font-mono-label">BriefReady SaaS</span>
+          <span className="font-mono-label">PitchPilot SaaS</span>
         </div>
       </div>
 

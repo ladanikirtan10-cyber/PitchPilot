@@ -8,7 +8,7 @@ export default async function LoginPage() {
     <Suspense
       fallback={
         <div className="min-h-screen flex items-center justify-center bg-[#F7F5F0] text-sm font-mono-label text-[#524E47]">
-          Loading BriefReady Sign In...
+          Loading PitchPilot Sign In...
         </div>
       }
     >

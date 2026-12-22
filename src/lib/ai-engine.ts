@@ -16,7 +16,7 @@ import {
 } from "./types";
 import { detectVagueTerms } from "./vague-terms";
 
-const SYSTEM_PROMPT = `You are BriefReady, a strict software scoping analyst.
+const SYSTEM_PROMPT = `You are PitchPilot, a strict software scoping analyst.
 Your ONLY job is to classify what the client explicitly stated in the pasted message without inventing ANY unstated details.
 
 CRITICAL RULES:
@@ -297,7 +297,7 @@ export interface AnalyzeOptions {
 }
 
 /**
- * Full BriefReady 5-stage analysis pipeline:
+ * Full PitchPilot 5-stage analysis pipeline:
  * 1. Rule pre-scan (PII masking, vague terms, chrono-node dates)
  * 2. AI extraction (Gemini -> OpenAI -> deterministic fallback)
  * 3. Safety Gate (Quote Validator + negation/conditional/contradiction checks)
@@ -323,7 +323,7 @@ export async function analyzeProjectRequest(options: AnalyzeOptions): Promise<An
   const openaiFn = options.providers?.openai ?? callOpenAIProvider;
 
   let provider: "gemini" | "openai" | "deterministic_fallback" = "deterministic_fallback";
-  let model = "briefready-rules-v1";
+  let model = "pitchpilot-rules-v1";
   let isFallback = false;
   let fallbackReason: string | undefined;
   const warnings: string[] = [];
@@ -346,7 +346,7 @@ export async function analyzeProjectRequest(options: AnalyzeOptions): Promise<An
       const openaiMsg = openaiErr instanceof Error ? openaiErr.message : "OpenAI unavailable";
       isFallback = true;
       provider = "deterministic_fallback";
-      model = "briefready-deterministic-rules-v1";
+      model = "pitchpilot-deterministic-rules-v1";
       fallbackReason = `AI providers unavailable (${geminiMsg}; ${openaiMsg}). Running deterministic rule-based review so your workspace remains usable.`;
       warnings.push(fallbackReason);
       aiOutput = runDeterministicExtraction(originalInput, projectTypeHint);

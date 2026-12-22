@@ -15,12 +15,12 @@ import {
   UserRole,
 } from "@/lib/saas-types";
 
-const LOCAL_STORE_PATH = path.join(process.cwd(), ".briefready-data.json");
+const LOCAL_STORE_PATH = path.join(process.cwd(), ".pitchpilot-data.json");
 
 const globalForStore = globalThis as unknown as {
-  __briefreadyMemoryStore?: PersistedDatabaseState;
-  __briefreadyPgPool?: Pool;
-  __briefreadyPgInitPromise?: Promise<void>;
+  __pitchpilotMemoryStore?: PersistedDatabaseState;
+  __pitchpilotPgPool?: Pool;
+  __pitchpilotPgInitPromise?: Promise<void>;
 };
 
 function isVercelServerless(): boolean {
@@ -32,8 +32,8 @@ export function isPostgresConfigured(): boolean {
 }
 
 async function getPgPool(): Promise<Pool> {
-  if (!globalForStore.__briefreadyPgPool) {
-    globalForStore.__briefreadyPgPool = new Pool({
+  if (!globalForStore.__pitchpilotPgPool) {
+    globalForStore.__pitchpilotPgPool = new Pool({
       connectionString: process.env.DATABASE_URL,
       max: 5,
       ssl:
@@ -43,10 +43,10 @@ async function getPgPool(): Promise<Pool> {
           : { rejectUnauthorized: false },
     });
   }
-  const pool = globalForStore.__briefreadyPgPool;
+  const pool = globalForStore.__pitchpilotPgPool;
 
-  if (!globalForStore.__briefreadyPgInitPromise) {
-    globalForStore.__briefreadyPgInitPromise = (async () => {
+  if (!globalForStore.__pitchpilotPgInitPromise) {
+    globalForStore.__pitchpilotPgInitPromise = (async () => {
       await pool.query(`
         CREATE TABLE IF NOT EXISTS br_users (
           id TEXT PRIMARY KEY,
@@ -205,13 +205,13 @@ async function getPgPool(): Promise<Pool> {
     })();
   }
 
-  await globalForStore.__briefreadyPgInitPromise;
+  await globalForStore.__pitchpilotPgInitPromise;
   return pool;
 }
 
 function readLocalState(): PersistedDatabaseState {
-  if (globalForStore.__briefreadyMemoryStore) {
-    return globalForStore.__briefreadyMemoryStore;
+  if (globalForStore.__pitchpilotMemoryStore) {
+    return globalForStore.__pitchpilotMemoryStore;
   }
 
   if (!isVercelServerless()) {
@@ -219,7 +219,7 @@ function readLocalState(): PersistedDatabaseState {
       if (fs.existsSync(LOCAL_STORE_PATH)) {
         const raw = fs.readFileSync(LOCAL_STORE_PATH, "utf8");
         const parsed = JSON.parse(raw) as PersistedDatabaseState;
-        globalForStore.__briefreadyMemoryStore = parsed;
+        globalForStore.__pitchpilotMemoryStore = parsed;
         return parsed;
       }
     } catch {
@@ -228,13 +228,13 @@ function readLocalState(): PersistedDatabaseState {
   }
 
   const seeded = createInitialSeedState();
-  globalForStore.__briefreadyMemoryStore = seeded;
+  globalForStore.__pitchpilotMemoryStore = seeded;
   writeLocalState(seeded);
   return seeded;
 }
 
 function writeLocalState(state: PersistedDatabaseState): void {
-  globalForStore.__briefreadyMemoryStore = state;
+  globalForStore.__pitchpilotMemoryStore = state;
   if (!isVercelServerless()) {
     try {
       fs.writeFileSync(LOCAL_STORE_PATH, JSON.stringify(state, null, 2), "utf8");

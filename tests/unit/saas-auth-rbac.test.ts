@@ -15,7 +15,7 @@ import {
   setUserActiveStatus,
 } from "@/lib/data/store";
 
-describe("BriefReady SaaS Auth, RBAC, Isolation & Health", () => {
+describe("PitchPilot SaaS Auth, RBAC, Isolation & Health", () => {
   it("hashes and verifies passwords securely and rejects incorrect passwords", () => {
     const hash = hashPassword("StrongPass#2026");
     expect(hash).toContain(":");

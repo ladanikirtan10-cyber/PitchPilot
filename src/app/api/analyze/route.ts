@@ -86,7 +86,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: true, result }, { status: 200 });
   } catch (err) {
     const msg = err instanceof Error ? err.message : "Unknown";
-    console.error("[BriefReady API] Analysis error:", msg);
+    console.error("[PitchPilot API] Analysis error:", msg);
     await recordSystemError("api/analyze", msg);
     return NextResponse.json(
       {

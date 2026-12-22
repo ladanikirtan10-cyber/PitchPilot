@@ -5,7 +5,7 @@ import { locateQuoteInSource, validateExtractedRequirements } from "@/lib/quote-
 import { AIExtractionSchema, AnalyzeRequestSchema } from "@/lib/schemas";
 import { detectVagueTerms } from "@/lib/vague-terms";
 
-describe("BriefReady Core Engine & Safety Gate", () => {
+describe("PitchPilot Core Engine & Safety Gate", () => {
   it("1. Vague website request: flags vague wording, missing decisions, and marks brief fields 'To be confirmed.'", async () => {
     const res = await analyzeProjectRequest({
       requestText: "Build a modern website quickly.",

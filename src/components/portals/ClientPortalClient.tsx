@@ -527,7 +527,7 @@ export function ClientPortalClient({
               Submit a Project Request
             </h1>
             <p className="text-sm text-[#524E47]">
-              Write naturally—even informal or incomplete thoughts work. BriefReady will structure
+              Write naturally—even informal or incomplete thoughts work. PitchPilot will structure
               confirmed items and identify what needs clarification.
             </p>
           </div>
@@ -882,7 +882,7 @@ export function ClientPortalClient({
               Clarification Questions
             </h1>
             <p className="text-sm text-[#524E47]">
-              Answer open questions from BriefReady or your assigned freelancer. Every answer
+              Answer open questions from PitchPilot or your assigned freelancer. Every answer
               remains linked to its original question.
             </p>
           </div>

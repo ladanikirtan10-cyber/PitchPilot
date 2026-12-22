@@ -8,7 +8,7 @@ async function clickPortalNav(page: Page, buttonName: RegExp | string) {
   await page.getByRole("button", { name: buttonName }).first().click();
 }
 
-test.describe("BriefReady SaaS Platform E2E", () => {
+test.describe("PitchPilot SaaS Platform E2E", () => {
   test("Landing page shows commercial SaaS branding, Coming Soon roadmap, and links cleanly", async ({
     page,
   }) => {
@@ -153,7 +153,7 @@ test.describe("BriefReady SaaS Platform E2E", () => {
 
     await clickPortalNav(page, /^Users/i);
     await page.getByLabel("Search users").fill("Maya");
-    await expect(page.getByText("client@demo.briefready.io")).toBeVisible();
+    await expect(page.getByText("client@demo.pitchpilot.io")).toBeVisible();
 
     await clickPortalNav(page, /^AI Usage/i);
     await expect(

@@ -5,7 +5,7 @@ export async function GET() {
   const health = await getRealSystemHealth();
   return NextResponse.json({
     ok: true,
-    service: "BriefReady",
+    service: "PitchPilot",
     health,
   });
 }

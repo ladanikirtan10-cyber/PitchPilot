@@ -33,7 +33,7 @@ import { BriefEditorPanel } from "./BriefEditorPanel";
 import { DeliverablesPanel } from "./DeliverablesPanel";
 import { ClientQuestionsPanel } from "./ClientQuestionsPanel";
 
-const STORAGE_KEY = "briefready:workspace:v1";
+const STORAGE_KEY = "pitchpilot:workspace:v1";
 
 type WorkspaceTab = "review" | "brief" | "deliverables" | "questions";
 
@@ -203,7 +203,7 @@ export function WorkspaceClient() {
           "warning"
         );
       } else {
-        toast("BriefReady analysis complete.");
+        toast("PitchPilot analysis complete.");
       }
     } catch {
       setValidationError("Network error while reaching the analysis API.");
@@ -402,10 +402,10 @@ export function WorkspaceClient() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `briefready-${result.detectedProjectType}-${Date.now()}.json`;
+    a.download = `pitchpilot-${result.detectedProjectType}-${Date.now()}.json`;
     a.click();
     URL.revokeObjectURL(url);
-    toast("Exported full BriefReady analysis package (.json).");
+    toast("Exported full PitchPilot analysis package (.json).");
   };
 
   const tabs: Array<{
@@ -514,7 +514,7 @@ export function WorkspaceClient() {
               Paste a client request above or pick an example to begin.
             </h2>
             <p className="text-sm text-[#524E47] max-w-xl mx-auto">
-              BriefReady will separate confirmed requirements from unclear wording, surface missing
+              PitchPilot will separate confirmed requirements from unclear wording, surface missing
               decisions, verify exact quotations, and build an editable project brief.
             </p>
           </div>

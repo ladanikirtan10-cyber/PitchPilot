@@ -212,7 +212,7 @@ export function FreelancerPortalClient({
       if (next.meta.isFallback) {
         toast("AI provider unavailable — deterministic fallback analysis active.", "warning");
       } else {
-        toast("BriefReady analysis complete.");
+        toast("PitchPilot analysis complete.");
       }
     } catch {
       setValidationError("Network error while analysing request.");

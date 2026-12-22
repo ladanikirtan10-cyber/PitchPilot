@@ -31,19 +31,19 @@ export interface PersistedDatabaseState {
 export const DEMO_ACCOUNTS = {
   client: {
     id: "usr-demo-client-1",
-    email: "client@demo.briefready.io",
+    email: "client@demo.pitchpilot.io",
     name: "Maya Patel",
     role: "client" as UserRole,
   },
   freelancer: {
     id: "usr-demo-freelancer-1",
-    email: "freelancer@demo.briefready.io",
+    email: "freelancer@demo.pitchpilot.io",
     name: "Arjun Mehta",
     role: "freelancer" as UserRole,
   },
   admin: {
     id: "usr-demo-admin-1",
-    email: "admin@demo.briefready.io",
+    email: "admin@demo.pitchpilot.io",
     name: "Elena Vance",
     role: "admin" as UserRole,
   },
@@ -55,7 +55,7 @@ export function createInitialSeedState(): PersistedDatabaseState {
     new Date(now - offsetMinutes * 60_000).toISOString();
 
   // Default password for demo accounts (only used in demo environment)
-  const demoPasswordHash = hashPassword("BriefReadyDemo#2026");
+  const demoPasswordHash = hashPassword("PitchPilotDemo#2026");
 
   const users: StoredUserRecord[] = [
     {
@@ -343,7 +343,7 @@ export function createInitialSeedState(): PersistedDatabaseState {
         briefHtml: bakeryBuilt.briefHtml,
         briefMarkdown: bakeryBuilt.briefMarkdown,
         provider: "deterministic_fallback",
-        model: "briefready-seed-v1",
+        model: "pitchpilot-seed-v1",
         isFallback: false,
         clientApproved: false,
         approvedAt: null,
@@ -407,7 +407,7 @@ export function createInitialSeedState(): PersistedDatabaseState {
           senderId: DEMO_ACCOUNTS.freelancer.id,
           senderName: DEMO_ACCOUNTS.freelancer.name,
           senderRole: "freelancer",
-          body: "Hi Maya! I ran your request through BriefReady and posted 2 critical questions on launch date and page list under Clarifications.",
+          body: "Hi Maya! I ran your request through PitchPilot and posted 2 critical questions on launch date and page list under Clarifications.",
           createdAt: iso(90),
         },
       ],
@@ -567,7 +567,7 @@ export function createInitialSeedState(): PersistedDatabaseState {
       userRole: "freelancer",
       isDemo: true,
       provider: "deterministic_fallback",
-      model: "briefready-deterministic-rules-v1",
+      model: "pitchpilot-deterministic-rules-v1",
       success: false,
       isFallback: true,
       durationMs: 18,

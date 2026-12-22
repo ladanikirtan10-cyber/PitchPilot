@@ -2,11 +2,11 @@ import crypto from "node:crypto";
 import { cookies } from "next/headers";
 import { SafeUser, UserRole } from "./saas-types";
 
-export const SESSION_COOKIE_NAME = "briefready_session";
+export const SESSION_COOKIE_NAME = "pitchpilot_session";
 
 const EPHEMERAL_FALLBACK_SECRET = crypto
   .createHash("sha256")
-  .update("briefready-local-dev-session-fallback-key")
+  .update("pitchpilot-local-dev-session-fallback-key")
   .digest("hex");
 
 export function isProductionSessionSecretConfigured(): boolean {

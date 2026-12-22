@@ -105,10 +105,10 @@ export function PortalShell({
 
             <Link href="/" className="inline-flex items-center gap-2 shrink-0">
               <span className="inline-flex h-8 w-8 items-center justify-center rounded-md border border-[#161614] bg-[#FDE047] font-display font-bold text-xs text-[#161614]">
-                BR
+                PP
               </span>
               <span className="font-display text-lg font-bold tracking-tight text-[#161614] hidden sm:inline">
-                BriefReady
+                PitchPilot
               </span>
             </Link>
 

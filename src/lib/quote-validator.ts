@@ -169,7 +169,7 @@ export interface ValidationPipelineResult {
 }
 
 /**
- * Runs the BriefReady Safety Gate:
+ * Runs the PitchPilot Safety Gate:
  * - Every quote must exist in the original message; unverified quotes can NEVER be confirmed.
  * - Detects negations and conditionals around quotations.
  * - Detects contradictory requirements across the message.

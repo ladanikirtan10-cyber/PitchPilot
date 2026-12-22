@@ -6,7 +6,7 @@ export default function WorkspacePage() {
     <Suspense
       fallback={
         <div className="min-h-screen flex items-center justify-center bg-[#F7F5F0] text-sm font-mono-label text-[#524E47]">
-          Loading BriefReady Workspace...
+          Loading PitchPilot Workspace...
         </div>
       }
     >

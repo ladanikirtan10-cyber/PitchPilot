@@ -25,7 +25,7 @@
 # misc
 .DS_Store
 *.pem
-.briefready-data.json
+.pitchpilot-data.json
 
 # debug
 npm-debug.log*

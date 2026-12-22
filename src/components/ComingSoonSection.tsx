@@ -113,7 +113,7 @@ export function ComingSoonSection({ compact = false }: { compact?: boolean }) {
               id="coming-soon-heading"
               className="mt-3 font-display text-2xl sm:text-3xl font-bold tracking-tight text-[#161614]"
             >
-              Upcoming BriefReady capabilities
+              Upcoming PitchPilot capabilities
             </h2>
             <p className="mt-1.5 text-sm text-[#524E47]">
               These capabilities are on our active product roadmap and are not yet enabled in the

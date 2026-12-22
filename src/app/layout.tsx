@@ -21,7 +21,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BriefReady — From Vague Requests to Crystal-Clear Project Briefs",
+  title: "PitchPilot — From Vague Requests to Crystal-Clear Project Briefs",
   description:
     "Turn vague client messages into structured, evidence-backed project briefs. Separate confirmed requirements, unclear wording, missing decisions, deliverables, and prioritised client questions.",
 };
