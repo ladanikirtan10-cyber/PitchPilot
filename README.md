@@ -4,6 +4,8 @@
 
 PitchPilot gives freelancers and the clients they work with one shared place to turn vague requests ("make it pop, ASAP") into clear requirements, a checklist of deliverables, and a brief both sides can approve.
 
+**Live App (Vercel):** https://pitchpilot-five-weld.vercel.app
+
 ---
 
 ## What you get
@@ -42,6 +44,8 @@ npm run test:e2e                   # Playwright, desktop and mobile
 ```
 
 ## Deploying to Vercel
+
+**Live deployment:** https://pitchpilot-five-weld.vercel.app
 
 1. Add the environment variables above in **Project Settings → Environment Variables**.
 2. Deploy from the `main` branch, or run `npx vercel --prod`.
